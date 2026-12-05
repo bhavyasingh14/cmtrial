@@ -1,0 +1,200 @@
+.hero {
+  padding-top: 20px;
+  padding-bottom: 18px;
+}
+
+.hero-note {
+  display: none;
+}
+
+.community-banner {
+  margin: 0 auto 20px;
+  padding: 14px 18px;
+}
+
+.community-banner h2 {
+  font-size: 21px;
+}
+
+.community-banner p {
+  font-size: 13px;
+}
+
+.masthead nav {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.masthead a.text-button {
+  text-decoration: none;
+}
+
+.site-links,
+.after-game-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.page-footer {
+  flex-wrap: wrap;
+}
+
+.site-links a {
+  text-underline-offset: 3px;
+}
+
+.after-game-actions {
+  margin-bottom: 20px;
+}
+
+.after-game-actions .button,
+.after-game-community .button {
+  text-decoration: none;
+}
+
+.after-game-community,
+.how-example {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 8px;
+  background: #b4e4d6;
+  color: #284f45;
+}
+
+.after-game-community p {
+  margin: 0 0 10px;
+}
+
+#categoryExplanations details {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+#categoryExplanations summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#categoryExplanations p {
+  margin: 8px 0 0;
+}
+
+.example-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.example-cards span {
+  padding: 10px;
+  text-align: center;
+  background: #fff6a9;
+  color: #284f45;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.how-example h3 {
+  margin: 0 0 12px;
+}
+
+.how-example p {
+  font-size: 13px;
+}
+
+.info-brand {
+  font: 26px var(--serif);
+  text-decoration: none;
+}
+
+.info-page,
+.puzzle-context {
+  max-width: 730px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.info-page h1 {
+  font-size: clamp(32px, 7vw, 48px);
+  white-space: normal;
+  letter-spacing: -1px;
+}
+
+.info-page h2,
+.puzzle-context h2 {
+  font: 28px var(--serif);
+}
+
+.info-page p {
+  line-height: 1.8;
+}
+
+.info-page .close-dialog {
+  display: none;
+}
+
+.info-page select {
+  max-width: 100%;
+  margin: 12px 0;
+  padding: 10px;
+  font: inherit;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.archive-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.archive-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.archive-card:hover {
+  background: #b4e4d6;
+}
+
+.archive-status {
+  font-size: 12px;
+}
+
+.puzzle-context {
+  font-size: 13px;
+}
+
+.puzzle-context ul {
+  columns: 2;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 18px 16px 16px;
+  }
+
+  .community-banner {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .community-banner h2 {
+    font-size: 19px;
+  }
+
+  .archive-card {
+    flex-direction: column;
+  }
+
+  .after-game-actions > * {
+    flex: 1 1 150px;
+  }
+}
