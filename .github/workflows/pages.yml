@@ -1,13 +1,10 @@
-name: Build and publish CineMandali
+name: Publish CineMandali demo
 
 on:
   push:
     branches: ["main"]
 
   workflow_dispatch:
-
-  schedule:
-    - cron: "35 18 * * *"
 
 permissions:
   contents: read
@@ -30,17 +27,19 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Configure GitHub Pages
+      - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Generate website pages
-        run: python3 scripts/build_pages.py
+      - name: Build demo
+        run: |
+          python3 scripts/build_pages.py
+          python3 scripts/prepare_demo.py
 
-      - name: Upload website
+      - name: Upload generated demo
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
 
-      - name: Publish website
+      - name: Publish demo
         id: deployment
         uses: actions/deploy-pages@v5
