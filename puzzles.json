@@ -1,0 +1,2774 @@
+{
+  "timezone": "Asia/Kolkata",
+  "startDate": "2026-10-15",
+  "puzzles": [
+    {
+      "id": "001",
+      "number": "001",
+      "date": "2026-10-15",
+      "title": "The opening show",
+      "groups": [
+        {
+          "id": "bhansali",
+          "difficulty": 1,
+          "name": "Movies directed by Sanjay Leela Bhansali",
+          "items": [
+            {
+              "id": "hum-dil",
+              "title": "Hum Dil De Chuke Sanam",
+              "year": 1999
+            },
+            {
+              "id": "guzaarish",
+              "title": "Guzaarish",
+              "year": 2010
+            },
+            {
+              "id": "ram-leela",
+              "title": "Ram-Leela",
+              "year": 2013
+            },
+            {
+              "id": "saawariya",
+              "title": "Saawariya",
+              "year": 2007
+            }
+          ]
+        },
+        {
+          "id": "remakes",
+          "difficulty": 2,
+          "name": "Hindi remakes of South Indian films",
+          "items": [
+            {
+              "id": "tere-naam",
+              "title": "Tere Naam",
+              "year": 2003
+            },
+            {
+              "id": "ghajini",
+              "title": "Ghajini",
+              "year": 2008
+            },
+            {
+              "id": "rowdy",
+              "title": "Rowdy Rathore",
+              "year": 2012
+            },
+            {
+              "id": "saathiya",
+              "title": "Saathiya",
+              "year": 2002
+            }
+          ]
+        },
+        {
+          "id": "mute",
+          "difficulty": 3,
+          "name": "Movies with a mute character",
+          "items": [
+            {
+              "id": "barfi",
+              "title": "Barfi!",
+              "year": 2012
+            },
+            {
+              "id": "bajrangi",
+              "title": "Bajrangi Bhaijaan",
+              "year": 2015
+            },
+            {
+              "id": "iqbal",
+              "title": "Iqbal",
+              "year": 2005
+            },
+            {
+              "id": "black",
+              "title": "Black",
+              "year": 2005
+            }
+          ]
+        },
+        {
+          "id": "debuts",
+          "difficulty": 4,
+          "name": "Feature directorial debuts in Hindi cinema",
+          "items": [
+            {
+              "id": "dabangg",
+              "title": "Dabangg",
+              "year": 2010
+            },
+            {
+              "id": "ek-main",
+              "title": "Ek Main Aur Ekk Tu",
+              "year": 2012
+            },
+            {
+              "id": "sulemani",
+              "title": "Sulemani Keeda",
+              "year": 2014
+            },
+            {
+              "id": "masaan",
+              "title": "Masaan",
+              "year": 2015
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-16",
+      "date": "2026-10-16",
+      "number": "002",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Karan Johar Directorials",
+          "items": [
+            "Kabhi Khushi Kabhie Gham",
+            "Student of the Year",
+            "Kuch Kuch Hota Hai",
+            "Rocky aur Rani Kii Prem Kahani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Bollywood Spy Thrillers",
+          "items": [
+            "Dhurandhar",
+            "Raazi",
+            "D-Day",
+            "Khufiya"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Indie Bands",
+          "items": [
+            "Silk Route",
+            "Euphoria",
+            "Indian Ocean",
+            "The Local Train"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Last Word of Raj and DK Directorials",
+          "items": [
+            "Ending",
+            "Gentleman",
+            "City",
+            "Gulaabs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-17",
+      "date": "2026-10-17",
+      "number": "003",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Hindi Superhero Movies",
+          "items": [
+            "Bhavesh Joshi",
+            "Krrish",
+            "Ra. One",
+            "A Flying Jatt"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Hindi Movies about College Life",
+          "items": [
+            "Mohabbatein",
+            "3 Idiots",
+            "Fukrey",
+            "Ishq Vishk"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Names of more than one Hindi Song",
+          "items": [
+            "Rasiya",
+            "Zinda",
+            "Tere Bin",
+            "Naina"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies where a dog is pivotal to the plot",
+          "items": [
+            "Hum Aapke Hain Koun",
+            "Entertainment",
+            "Dil Dhadakne Do",
+            "Chillar Party"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-18",
+      "date": "2026-10-18",
+      "number": "004",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Makers of the Aashiqui 2 Album",
+          "items": [
+            "Arijit Singh",
+            "Mithoon",
+            "Irshad Kamil",
+            "Jeet Gannguli"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Kabir Khan Directorials",
+          "items": [
+            "New York",
+            "Ek Tha Tiger",
+            "83",
+            "Phantom"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Sports Biopics",
+          "items": [
+            "Bhaag Milkha Bhaag",
+            "Azhar",
+            "Chandu Champion",
+            "Mary Kom"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Places Bunny and Naina mention in their banter in YJHD",
+          "items": [
+            "Maratha Mandir",
+            "Wankhede",
+            "San Francisco",
+            "Paris"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-19",
+      "date": "2026-10-19",
+      "number": "005",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Movies based on short stories ",
+          "items": [
+            "Lootera",
+            "7 Khoon Maaf",
+            "Raincoat",
+            "Ek Thi Daayan"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Udit Narayan Songs",
+          "items": [
+            "Pehla Nasha",
+            "Main Yahaan Hoon",
+            "Ae Ajnabi",
+            "Jaadoo Teri Nazar"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Locations in Zindagi Na Milegi Dobara",
+          "items": [
+            "Barcelona",
+            "Buñol",
+            "Seville",
+            "Costa Brava"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies with Shared Titles",
+          "items": [
+            "Golmaal",
+            "Aankhen",
+            "Dostana",
+            "Baaghi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-20",
+      "date": "2026-10-20",
+      "number": "006",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Imtiaz Ali Directorials",
+          "items": [
+            "Jab We Met",
+            "Love Aaj Kal",
+            "Rockstar",
+            "Tamasha"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Madhuri Dixit Films",
+          "items": [
+            "Devdas",
+            "Tezaab",
+            "Beta",
+            "Saajan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Components of the Student of the Year Competition",
+          "items": [
+            "Quiz Test",
+            "Treasure Hunt",
+            "Dance Battle",
+            "Triathlon"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Mentioned at the beginning of Dil Ke Taj Mahal Mein",
+          "items": [
+            "Madhubala",
+            "Zohra-jabeen",
+            "Apsara",
+            "Hoor Pari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-21",
+      "date": "2026-10-21",
+      "number": "007",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Siddharth Anand Directorials",
+          "items": [
+            "Ta Ra Rum Pum",
+            "Bachna Ae Haseeno",
+            "Salaam Namaste",
+            "Anjaana Anjaani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Upbeat Songs Written by Gulzar",
+          "items": [
+            "Beedi",
+            "Namak",
+            "Kajra Re",
+            "Dhan Te Nan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Nicknames in Om Shanti Om",
+          "items": [
+            "Omi",
+            "Pappu",
+            "Sandy",
+            "Mike"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hindi Film Titles that are alliterations",
+          "items": [
+            "Chupke Chupke",
+            "Bhool Bhulaiyaa",
+            "Dil Dhadakne Do",
+            "Maya Memsaab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-22",
+      "date": "2026-10-22",
+      "number": "008",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "A.R. Rahman Musicals ",
+          "items": [
+            "Roja",
+            "Dil Se",
+            "Lagaan",
+            "Tamasha"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies with Places in the Title ",
+          "items": [
+            "Delhi-6",
+            "Madras Cafe",
+            "Bombay Talkies",
+            "Kurukshetra"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Bollywood Films with Twins",
+          "items": [
+            "Do Patti",
+            "Chaalbaaz",
+            "Dhoom 3",
+            "Kaminey"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Things Farhan Akhtar lost in Pichle Saat Dinon Mein",
+          "items": [
+            "A half-read novel",
+            "Two passes of a one-day match",
+            "A girl's phone number",
+            "New sunglasses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-23",
+      "date": "2026-10-23",
+      "number": "009",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Gangs of Wasseypur Characters",
+          "items": [
+            "Faizal",
+            "Sardar",
+            "Nagma",
+            "Mohsina"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Rajkummar Rao Films",
+          "items": [
+            "Shahid",
+            "Bareilly Ki Barfi",
+            "Shaadi Mein Zaroor Aana",
+            "Stree"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Hindi Movie Titles with Numbers",
+          "items": [
+            "Ek Villain",
+            "Hum Dono",
+            "3 Idiots",
+            "Paanch"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Food Items in Andaz Apna Apna",
+          "items": [
+            "Kali Mirch Ke Laddoo",
+            "Karela Soup",
+            "Mirchi Salad",
+            "Ghode Ka Julab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-24",
+      "date": "2026-10-24",
+      "number": "010",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Farah Khan Directorials",
+          "items": [
+            "Om Shanti Om",
+            "Tees Maar Khan",
+            "Happy New Year",
+            "Main Hoon Na"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Ensemble Films",
+          "items": [
+            "Dil Dhadakne Do",
+            "Kabhi Khushi Kabhie Gham",
+            "Amar Akbar Anthony",
+            "Ramprasad Ki Tehrvi"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies Shot in Goa",
+          "items": [
+            "Dil Chahta Hai",
+            "Dear Zindagi",
+            "Golmaal Returns",
+            "Go Goa Gone"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Songs with Colours in the Title",
+          "items": [
+            "Grey Wala Shade",
+            "Kesariya",
+            "Kala Chashma",
+            "Gulabi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-25",
+      "date": "2026-10-25",
+      "number": "011",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Pritam and KK Songs",
+          "items": [
+            "Tu Hi Meri Shab Hai",
+            "Alvida",
+            "Zara Sa",
+            "Dil Ibadat"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Ayushmann Khurrana Social Comedies",
+          "items": [
+            "Badhaai Ho",
+            "Shubh Mangal Saavdhan",
+            "Dream Girl",
+            "Chandigarh Kare Aashiqui"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Actresses who played Geeta and Babita in Dangal",
+          "items": [
+            "Fatima Sana Sheikh",
+            "Sanya Malhotra",
+            "Zaira Wasim",
+            "Suhani Bhatnagar"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films where Akshaye Khanna has played an investigating officer",
+          "items": [
+            "Drishyam 2",
+            "Ittefaq",
+            "36 China Town",
+            "Mom"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-26",
+      "date": "2026-10-26",
+      "number": "012",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Raveena Tandon Songs (It's her birthday today)",
+          "items": [
+            "Kisi Disco Mein Jaaye",
+            "Ankhiyon Se Goli Maare",
+            "Tip Tip Barsa Paani",
+            "Tu Cheez Badi Hai Mast Mast"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Kangana Ranaut Movies",
+          "items": [
+            "Gangster",
+            "Queen",
+            "Tanu Weds Manu",
+            "Thalaivi"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Debutants in Mohabbatein",
+          "items": [
+            "Uday Chopra",
+            "Shamita Shetty",
+            "Kim Sharma",
+            "Jugal Hansraj"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films with Characters named Kabir",
+          "items": [
+            "War",
+            "Kabir Singh",
+            "Chak De! India",
+            "Yeh Jawaani Hai Deewani"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-27",
+      "date": "2026-10-27",
+      "number": "013",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Varun Dhawan-Alia Bhatt Movies",
+          "items": [
+            "⁠Student of the Year",
+            "Badrinath ki Dulhania",
+            "Humpty Sharma ki Dulhania",
+            "Kalank"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Anurag Kashyap Directorials",
+          "items": [
+            "⁠⁠Black Friday",
+            "Dev.D",
+            "Gulaal",
+            "Bombay Velvet"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Characters from Fukrey",
+          "items": [
+            "Hunny",
+            "Choocha",
+            "Zafar",
+            "Lali"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Part of the Rohit Shetty Cop Universe",
+          "items": [
+            "Singham",
+            "Simmba",
+            "Sooryavanshi",
+            "Indian Police Force"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-28",
+      "date": "2026-10-28",
+      "number": "014",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Vishal Bhardwaj Directorials ",
+          "items": [
+            "Maqbool",
+            "Omkara",
+            "Haider",
+            "O'Romeo"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Sidharth Malhotra Movies ",
+          "items": [
+            "Ek Villain",
+            "Brothers",
+            "Shershaah",
+            "A Gentleman"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": " Locations in Dard-E-Disco",
+          "items": [
+            "London",
+            "Paris",
+            "New York",
+            "Los Angeles"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hindi Movie Title Minus one letter",
+          "items": [
+            "Barf",
+            "Drishya",
+            "Bothers",
+            "Wecome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-29",
+      "date": "2026-10-29",
+      "number": "015",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "David Dhawan - Govinda Movies",
+          "items": [
+            "Bade Miyan Chhote Miyan",
+            "Partner",
+            "Coolie No. 1",
+            "Hero No. 1"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies with Salman Khan Cameos ",
+          "items": [
+            "Kuch Kuch Hota Hai",
+            "Ajab Prem Ki Ghazab Kahaani",
+            "Tees Maar Khan",
+            "Son of Sardaar"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Pageant Winners who became actresses",
+          "items": [
+            "Dia Mirza",
+            "Priyanka Chopra",
+            "Lara Dutta",
+            "Sushmita Sen"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies with Stand Up Comics",
+          "items": [
+            "Jab Tak Hai Jaan",
+            "Baar Baar Dekho",
+            "Tu Jhoothi Main Makkaar",
+            "Mr. X"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-30",
+      "date": "2026-10-30",
+      "number": "016",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Sooraj Barjatya Directorials ",
+          "items": [
+            "Maine Pyar Kiya",
+            "Hum Aapke Hain Koun",
+            "Hum Saath Saath Hain",
+            "Vivah"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "High Energy Dance Numbers ft. Katrina ",
+          "items": [
+            "Kamli",
+            "Sheila ki Jawani",
+            "Chikni Chameli",
+            "Suraiyya"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where the main character is a singer ",
+          "items": [
+            "Rock On",
+            "Aashiqui 2",
+            "Saiyaara",
+            "Secret Superstar"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Popular Ads ft. Amitabh Bachchan",
+          "items": [
+            "Bikaji",
+            "Navratna Cool Oil",
+            "Cadbury Dairy Milk",
+            "Kalyan Jewellers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-10-31",
+      "date": "2026-10-31",
+      "number": "017",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Rekha-Amitabh Bachchan Movies",
+          "items": [
+            "Silsila",
+            "Mr. Natwarlal",
+            "Muqaddar ka Sikandar",
+            "Suhaag"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies with SRK in a Negative Role",
+          "items": [
+            "Baazigar",
+            "Darr",
+            "Anjaam",
+            "Ram Jaane"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies ft. Siddhant Chaturvedi",
+          "items": [
+            "Gully Boy",
+            "Gehraaiyaan",
+            "Dhadak 2",
+            "Phone Bhoot"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hijack/Aviation Thrillers",
+          "items": [
+            "Neerja",
+            "Yodha",
+            "Chor Nikal ke Bhaga",
+            "Zameen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-01",
+      "date": "2026-11-01",
+      "number": "018",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Bollywood Villains ",
+          "items": [
+            "Mogambo",
+            "Gabbar",
+            "Crime Master Gogo",
+            "Kancha Cheena"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Shoojit Sircar Directorials ",
+          "items": [
+            "Piku",
+            "Vicky Donor",
+            "October",
+            "Gulabo Sitabo"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Ek Ladki Ko Dekha Toh Aisa Laga, Jaise ",
+          "items": [
+            "Lehron Ka Khel",
+            "Resham Ki Dor",
+            "Naachta Mor",
+            "Chaandni Raat"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hindi Movie Titles with Hidden Numbers",
+          "items": [
+            "Dushman",
+            "Saathiya",
+            "Eklavya",
+            "Dostana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-02",
+      "date": "2026-11-02",
+      "number": "019",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "SRK Films with On-Screen Character Deaths",
+          "items": [
+            "Baazigar",
+            "Kal Ho Naa Ho",
+            "Dil Se",
+            "Raees"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films with Shah Rukh Khan Cameos",
+          "items": [
+            "Brahmāstra Part One: Shiva",
+            "Ae Dil Hai Mushkil",
+            "Luck by Chance",
+            "Heyy Babyy"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films centered around a recipe/food",
+          "items": [
+            "Maska",
+            "Luv Shuv Tey Chicken Khurana",
+            "Daawat-e-Ishq",
+            "Sharmaji Namkeen"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors who have played characters based on Dawood Ibrahim",
+          "items": [
+            "Akshay Kumar",
+            "Danish Iqbal",
+            "Rishi Kapoor",
+            "Emraan Hashmi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-03",
+      "date": "2026-11-03",
+      "number": "020",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Imran Khan Movies",
+          "items": [
+            "Break Ke Baad",
+            "Luck",
+            "Jaane Tu... Ya Jaane Na",
+            "Ek Main Aur Ekk Tu"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Hindi Songs Based on Raag Yaman",
+          "items": [
+            "Laal Ishq",
+            "Moh Moh Ke Dhaage",
+            "Ay Hairathe",
+            "Ek Dil Ek Jaan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Actresses in Ladies vs Ricky Bahl",
+          "items": [
+            "Anushka Sharma",
+            "Dipannita Sharma",
+            "Aditi Sharma",
+            "Parineeti Chopra"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies that have a Character's Name from the Welcome Franchise",
+          "items": [
+            "Laila Majnu",
+            "Lucky The Racer",
+            "Ghungroo Ki Aawaaz",
+            "Wanted"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-04",
+      "date": "2026-11-04",
+      "number": "021",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs with KK’s Ooo",
+          "items": [
+            "Tu Hi Meri Shab Hai",
+            "Kya Mujhe Pyaar Hai",
+            "Zara Sa",
+            "Labon Ko"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Women Centric Movies",
+          "items": [
+            "Queen",
+            "Darlings",
+            "Kahaani",
+            "Veerey Di Wedding"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies with Saif Ali Khan as the Villain",
+          "items": [
+            "Tanhaji",
+            "Adipurush",
+            "Baazaar",
+            "Omkara"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Debut Movies of the Lead Cast of Andaz Apna Apna",
+          "items": [
+            "Qayamat se Qayamat Tak",
+            "Biwi Ho Toh Aisi",
+            "Prem Qaidi",
+            "Patthar Ke Phool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-05",
+      "date": "2026-11-05",
+      "number": "022",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Mughal-E-Azam",
+          "items": [
+            "Madhubala",
+            "Dilip Kumar",
+            "Prithviraj Kapoor",
+            "Nigar Sultana"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Heartbreak Songs ft. Arijit Singh ",
+          "items": [
+            "Channa Mereya",
+            "Bekhayali",
+            "Milne Hai Mujhse Aayi",
+            "Hamari Adhuri Kahani"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Anurag Basu Directorials",
+          "items": [
+            "Life in a… Metro",
+            "Kites",
+            "Jagga Jaasoos",
+            "Ludo"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Debut Movies of the Kapoor Family as a Lead",
+          "items": [
+            "Bobby",
+            "Refugee",
+            "Saawariya",
+            "Neel Kamal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-06",
+      "date": "2026-11-06",
+      "number": "023",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs from the Aashiqui 2 Album ",
+          "items": [
+            "Piya Aaye Na",
+            "Tum Hi Ho",
+            "Chahun Main Ya Naa",
+            "Sunn Raha Hai"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films with No.1 in the title",
+          "items": [
+            "Coolie",
+            "Hero",
+            "Biwi",
+            "Jodi"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cricket movies based on cricketers",
+          "items": [
+            "Azhar",
+            "MS Dhoni: The Untold Story",
+            "Kaun Pravin Tambe?",
+            "Shabaash Mithu"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Cricket movies not based on cricketers",
+          "items": [
+            "Lagaan",
+            "Patiala House",
+            "Kai Po Che!",
+            "Chain Kulii Ki Main Kulii"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-07",
+      "date": "2026-11-07",
+      "number": "024",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Hindi Movies ft. Kamal Haasan",
+          "items": [
+            "Sadma",
+            "Saagar",
+            "Chachi 420",
+            "Hey Ram"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Hindi Films Remade with the Same Name",
+          "items": [
+            "Don",
+            "Agneepath",
+            "Karz",
+            "Chashme Buddoor"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where a central character crosses the border",
+          "items": [
+            "Sarbjit",
+            "Gadar",
+            "Dunki",
+            "Happy Bhag Jayegi"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies on rituals around death",
+          "items": [
+            "Masaan",
+            "Ramprasad ki Tehrvi",
+            "Mukti Bhawan",
+            "Pagglait"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-08",
+      "date": "2026-11-08",
+      "number": "025",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Movies with Legal Provisions as the Title ",
+          "items": [
+            "Article 15",
+            "Article 370",
+            "Section 375",
+            "420 IPC"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies where a teacher is the central character ",
+          "items": [
+            "Hichki",
+            "Taare Zameen Par",
+            "Super 30",
+            "Paathshaala"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where one actor plays both dad and son ",
+          "items": [
+            "Shamshera",
+            "Sooryavansham",
+            "Jawan",
+            "Krrish"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies Titles with a Punctuation Mark",
+          "items": [
+            "Ra.One",
+            "Bang Bang!",
+            "Detective Byomkesh Bakshy!",
+            "Kabhi Khushi Kabhie Gham..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-09",
+      "date": "2026-11-09",
+      "number": "026",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Historical Dramas",
+          "items": [
+            "Mughal-E-Azam",
+            "Padmaavat",
+            "Asoka",
+            "Panipat"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs sung by the actor performing them on screen",
+          "items": [
+            "Pani Da Rang",
+            "Senorita",
+            "Hangover",
+            "Apna Time Aayega"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Educational institutions seen in Bollywood films",
+          "items": [
+            "Gurukul",
+            "Imperial College of Engineering",
+            "St. Teresa's",
+            "Bharat Vidya Mandir"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Rajpal Yadav Characters in Priyadarshan Films",
+          "items": [
+            "Martan Damdere",
+            "Chhote Pandit",
+            "Tulsidas Khan",
+            "Bandya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-10",
+      "date": "2026-11-10",
+      "number": "027",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Movies with Animals in the Title ",
+          "items": [
+            "Nagin",
+            "Bhediya",
+            "Sherni",
+            "Haathi Mere Saathi"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Con Films",
+          "items": [
+            "Special 26",
+            "Bunty aur Babli",
+            "Khosla ka Ghosla",
+            "Badmaash Company"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films that take place in a single day",
+          "items": [
+            "A Thursday",
+            "Monsoon Shootout",
+            "Khel Khel Mein",
+            "Raincoat"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies where Reema Lagoo plays the mom",
+          "items": [
+            "Kuch Kuch Hota Hai",
+            "Saajan",
+            "Yeh Dillagi",
+            "Hum Saath Saath Hain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-11",
+      "date": "2026-11-11",
+      "number": "028",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Mafia Movies ",
+          "items": [
+            "Satya",
+            "Company",
+            "Vaastav",
+            "Parinda"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Horror Movies ft. Bipasha Basu",
+          "items": [
+            "Raaz",
+            "Alone",
+            "Creature 3D",
+            "Aatma"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "English Translations of Hindi Movie Titles",
+          "items": [
+            "Riddle",
+            "Truth",
+            "Thirsty",
+            "Story"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies where Arshad Warsi plays the hero's friend ",
+          "items": [
+            "Lage Raho Munna Bhai",
+            "Hulchul",
+            "Maine Pyaar Kyun Kiya",
+            "Salaam Namaste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-12",
+      "date": "2026-11-12",
+      "number": "029",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "References to Drishyam",
+          "items": [
+            "Satsang",
+            "Panaji",
+            "Pav Bhaji",
+            "2nd October"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Hindi Movies that got shelved",
+          "items": [
+            "Jee Le Zaraa",
+            "The Immortal Ashwatthama",
+            "Inshallah",
+            "Takht"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where Boman Irani Plays a Negative Role",
+          "items": [
+            "Jolly LLB",
+            "Don",
+            "Housefull 3",
+            "Dilwale"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "TV actors who transitioned into films",
+          "items": [
+            "Sushant Singh Rajput",
+            "Vidya Balan",
+            "Mouni Roy",
+            "Irrfan Khan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-13",
+      "date": "2026-11-13",
+      "number": "030",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Dilwale",
+          "items": [
+            "Varun Dhawan",
+            "Shah Rukh Khan",
+            "Kajol",
+            "Kriti Sanon"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Members of the Heist Team in Happy New Year",
+          "items": [
+            "Nandu",
+            "Rohan",
+            "Jag",
+            "Tammy"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Hrishikesh Mukherjee Directorials",
+          "items": [
+            "Anand",
+            "Chupke Chupke",
+            "Gol Maal",
+            "Bawarchi"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films centred around an art form ",
+          "items": [
+            "Taal",
+            "Aaja Nachle",
+            "Rockstar",
+            "Gully Boy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-14",
+      "date": "2026-11-14",
+      "number": "031",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Padmaavat",
+          "items": [
+            "Ranveer Singh",
+            "Deepika Padukone",
+            "Shahid Kapoor",
+            "Jim Sarbh"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Yash Chopra Directorials",
+          "items": [
+            "Veer-Zaara",
+            "Silsila",
+            "Darr",
+            "Deewaar"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Hindi Movies where children are the main characters",
+          "items": [
+            "Taare Zameen Par",
+            "Chillar Party",
+            "Stanley ka Dabba",
+            "Dhanak"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Fruits/Vegetables mentioned before Sultan’s death scene in Gangs of Wasseypur",
+          "items": [
+            "Kela",
+            "Kathal",
+            "Litchi",
+            "Sitaphal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-15",
+      "date": "2026-11-15",
+      "number": "032",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Bollywood Serial Killer Movies",
+          "items": [
+            "Sangharsh",
+            "Raman Raghav 2.0",
+            "Murder 2",
+            "Cuttputli"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Actors who have played the PM of India",
+          "items": [
+            "Anupam Kher",
+            "Pankaj Tripathi",
+            "Vivek Oberoi",
+            "Kangana Ranaut"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies in which Sanjay Dutt has played a cop",
+          "items": [
+            "Dhamaal",
+            "Policegiri",
+            "Dhurandhar",
+            "Zila Ghaziabad"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Comeback Movies of Popular Actors",
+          "items": [
+            "Wanted",
+            "Pathaan",
+            "English Vinglish",
+            "Aaja Nachle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-16",
+      "date": "2026-11-16",
+      "number": "033",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Kabhi Alvida Naa Kehna",
+          "items": [
+            "Shah Rukh Khan",
+            "Rani Mukerji",
+            "Abhishek Bachchan",
+            "Preity Zinta"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Popular Songs ft. Alia Bhatt",
+          "items": [
+            "Samjhawan",
+            "Tenu Sang Rakhna",
+            "Ishq Wala Love",
+            "Kar Gayi Chull"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Names of the Siblings in Hum Saath Saath Hain",
+          "items": [
+            "Vivek",
+            "Prem",
+            "Vinod",
+            "Sangeeta"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Members of Bhuvan’s Cricket Team in Lagaan ",
+          "items": [
+            "Bhura",
+            "Lakha",
+            "Ishwar",
+            "Kachra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-17",
+      "date": "2026-11-17",
+      "number": "034",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Ramayana: Part 1",
+          "items": [
+            "Ranbir Kapoor",
+            "Sai Pallavi",
+            "Yash",
+            "Ravi Dubey"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies ft. Ravi Kishan",
+          "items": [
+            "Laapataa Ladies",
+            "Dhamaal 4",
+            "Mirzapur: The Movie",
+            "Race Gurram"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where the main character is not a human",
+          "items": [
+            "Makkhi/Eega",
+            "PK",
+            "777 Charlie",
+            "Robot/Enthiran"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies ft. a real life father-son duo",
+          "items": [
+            "Paa",
+            "Munna Bhai M.B.B.S",
+            "Jersey",
+            "Besharam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-18",
+      "date": "2026-11-18",
+      "number": "035",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs ft. Neeti Mohan",
+          "items": [
+            "Jiya Re",
+            "Nainowale Ne",
+            "Saadi Galli Aaja",
+            "Tune Maari Entriyaan"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Actors who Younger Brothers of Bollywood Actors",
+          "items": [
+            "Aparshakti Khurana",
+            "Ishaan Khatter",
+            "Arbaaz Khan",
+            "Sunny Kaushal"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cast of MS Dhoni: The Untold Story ",
+          "items": [
+            "Sushant Singh Rajput",
+            "Disha Patani",
+            "Kiara Advani",
+            "Anupam Kher"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actresses whose name means a flower ",
+          "items": [
+            "Nargis",
+            "Juhi Chawla",
+            "Daisy Shah",
+            "Padmini Kolhapure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-19",
+      "date": "2026-11-19",
+      "number": "036",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Characters from 3 Idiots",
+          "items": [
+            "Rancho",
+            "Farhan",
+            "Raju",
+            "Pia"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films ft. Zeenat Aman",
+          "items": [
+            "Satyam Shivam Sundaram",
+            "Yaadon Ki Baaraat",
+            "Don",
+            "Qurbani"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs from Jagga Jasoos",
+          "items": [
+            "Galti se Mistake",
+            "Ullu ka Pattha",
+            "Jhumritalaiyya",
+            "Phir Wahi"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": " Films where the protagonist is a journalist",
+          "items": [
+            "Dhamaka",
+            "No One Killed Jessica",
+            "Rocky Aur Rani Kii Prem Kahaani",
+            "Page 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-20",
+      "date": "2026-11-20",
+      "number": "037",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs written by Kausar Munir",
+          "items": [
+            "Suno Na Sangemarmar",
+            "Aaj Se Teri",
+            "Falak Tak",
+            "Mashallah"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Leading Actresses of Rajkumar Hirani Films",
+          "items": [
+            "Anushka Sharma",
+            "Vidya Balan",
+            "Taapsee Pannu",
+            "Gracy Singh"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Actresses in Housefull 2",
+          "items": [
+            "Asin Thottumkal",
+            "Jacqueline Fernandez",
+            "Zareen Khan",
+            "Shazahn Padamsee"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Debut Films of Women Film Directors",
+          "items": [
+            "Salaam Bombay!",
+            "Filhaal...",
+            "Dhobi Ghat",
+            "Luck by Chance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-21",
+      "date": "2026-11-21",
+      "number": "038",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Gehraiyaan",
+          "items": [
+            "Deepika Padukone",
+            "Siddhant Chaturvedi",
+            "Ananya Panday",
+            "Dhairya Karwa"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs ft. Aishwarya Rai",
+          "items": [
+            "O Bekhabar",
+            "Barso Re",
+            "Crazy Kiya Re",
+            "Udi"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Add Ishq to complete the movie title",
+          "items": [
+            "Vishk",
+            "Salaam-E",
+            "Daawat-E",
+            "Kambhakkt"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies with an age gap romance",
+          "items": [
+            "Cheeni Kum",
+            "De De Pyaar De",
+            "Lamhe",
+            "Dil Chahta Hai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-22",
+      "date": "2026-11-22",
+      "number": "039",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Choreographers from the Hindi Film Industry",
+          "items": [
+            "Farah Khan",
+            "Saroj Khan",
+            "Ganesh Acharya",
+            "Remo D’Souza"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies ft. Ajay Devgn",
+          "items": [
+            "Singham",
+            "Gangajal",
+            "Drishyam",
+            "Raincoat"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs by Honey Singh",
+          "items": [
+            "Lungi Dance",
+            "Chaar Botal Vodka",
+            "Party All Night",
+            "One Bottle Down"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Directors that are FTII Graduates",
+          "items": [
+            "Rajkumar Hirani",
+            "Vidhu Vinod Chopra",
+            "Sanjay Leela Bhansali",
+            "Subhash Ghai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-23",
+      "date": "2026-11-23",
+      "number": "040",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs by Sonu Nigam",
+          "items": [
+            "Main Agar Kahoon",
+            "Abhi Mujh Mein Kahin",
+            "Soniyo",
+            "Dil Dooba"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Spy Thriller Films",
+          "items": [
+            "Baby",
+            "Mission Majnu",
+            "War",
+            "Alpha"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films ft. Bhumi Pednekar",
+          "items": [
+            "Toilet Ek Prem Katha",
+            "Pati Patni Aur Woh",
+            "Bala",
+            "Bhakshak"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hindi Films directed by A. R. Murugadoss",
+          "items": [
+            "Holiday",
+            "Akira",
+            "Ghajini",
+            "Sikandar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-24",
+      "date": "2026-11-24",
+      "number": "041",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of The Archies (2023)",
+          "items": [
+            "Agastya Nanda",
+            "Suhana Khan",
+            "Vedang Raina",
+            "Khushi Kapoor"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Sunny Sanskari ki Tulsi Kumari ",
+          "items": [
+            "Janhvi Kapoor",
+            "Varun Dhawan",
+            "Rohit Saraf",
+            "Sanya Malhotra"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Locations in Dhoom 2 ",
+          "items": [
+            "Namib",
+            "Mumbai",
+            "Rio",
+            "Fiji"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Locations in Karwaan",
+          "items": [
+            "Bengaluru",
+            "Kochi",
+            "Ooty",
+            "Kumarakoram"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-25",
+      "date": "2026-11-25",
+      "number": "042",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Shreya Ghoshal Songs ",
+          "items": [
+            "Piyu Bole",
+            "Bairi Piya",
+            "Dola Re Dola",
+            "Deewani Mastani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Aamir Khan Films",
+          "items": [
+            "Dil",
+            "Ishq",
+            "Ghulaam",
+            "Sarfarosh"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films based on Bengali Literature",
+          "items": [
+            "Devdas",
+            "Parineeta",
+            "Sahib Bibi aur Ghulam",
+            "Bandini"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Rajshri Heroines",
+          "items": [
+            "Madhuri Dixit",
+            "Bhagyashree",
+            "Sonali Bendre",
+            "Sharvari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-26",
+      "date": "2026-11-26",
+      "number": "043",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Dil Dhadakne Do",
+          "items": [
+            "Anushka Sharma",
+            "Ranveer Singh",
+            "Farhan Akhtar",
+            "Priyanka Chopra"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs by Alka Yagnik",
+          "items": [
+            "Agar Tum Saath Ho",
+            "Dil Laga Liya",
+            "Chura Ke Dil Mera",
+            "Baazigar O Baazigar"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films that show the 26/11 Mumbai attack ",
+          "items": [
+            "The Attacks of 26/11",
+            "Major",
+            "Prahaar",
+            "Dhurandhar"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films Starring South Indian Actresses",
+          "items": [
+            "Chhaava",
+            "Himmatwala",
+            "Jawan",
+            "Kisi Ka Bhai Kisi Ki Jaan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-27",
+      "date": "2026-11-27",
+      "number": "044",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast Members of Golmaal Again ",
+          "items": [
+            "Ajay Devgn",
+            "Tabu",
+            "Parineeti Chopra",
+            "Arshad Warsi"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films ft. Ileana D’Cruz",
+          "items": [
+            "Main Tera Hero",
+            "Raid",
+            "Rustom",
+            "Happy Ending"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Remo D’Souza Directorials ",
+          "items": [
+            "ABCD 2",
+            "A Flying Jatt",
+            "Race 3",
+            "F.A.L.T.U"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films with Nawazuddin Siddiqui in a Negative Role",
+          "items": [
+            "Thamma",
+            "Raman Raghav 2.0",
+            "Black Friday",
+            "Badlapur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-28",
+      "date": "2026-11-28",
+      "number": "045",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Yami Gautam ",
+          "items": [
+            "Nayyi Navelli",
+            "Vicky Donor",
+            "Kaabil",
+            "Sanam Re"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs from Kal Ho Naa Ho",
+          "items": [
+            "Kuch To Hua Hai",
+            "Pretty Woman",
+            "Maahi Ve",
+            "It's the Time to Disco"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs titles with items of clothing",
+          "items": [
+            "Saree Ke Fall Sa",
+            "Ghagra",
+            "Sharara",
+            "Dupatta Tera Nau Rang Da"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movie Titles with an Actor’s name in it ",
+          "items": [
+            "Govinda Naam Mera",
+            "R... Rajkumar",
+            "Bol Bachchan",
+            "Aamir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-29",
+      "date": "2026-11-29",
+      "number": "046",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Bareilly Ki Barfi ",
+          "items": [
+            "Kriti Sanon",
+            "Ayushmann Khurrana",
+            "Rajkummar Rao",
+            "Pankaj Tripathi"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Chupke Chupke ",
+          "items": [
+            "Amitabh Bachchan",
+            "Dharmendra",
+            "Jaya Bachchan",
+            "Sharmila Tagore"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Vishal-Shekhar Albums ",
+          "items": [
+            "Anjaana Anjaani",
+            "Ta Ra Rum Pum",
+            "Tashan",
+            "I Hate Luv Storys"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "First Part of Bollywood Trilogies",
+          "items": [
+            "Dhoom",
+            "Koi… Mil Gaya",
+            "Murder",
+            "Sarkar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-11-30",
+      "date": "2026-11-30",
+      "number": "047",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Hum Aapke Hain Koun..! ",
+          "items": [
+            "Salman Khan",
+            "Madhuri Dixit",
+            "Renuka Shahane",
+            "Mohnish Bahl"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Historical Dramas",
+          "items": [
+            "Jodhaa Akbar",
+            "Panipat",
+            "Samrat Prithviraj",
+            "Ponniyin Selvan: I"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs written by Piyush Mishra",
+          "items": [
+            "Ik Bagal",
+            "Husna",
+            "Aaja Nachle",
+            "Aarambh"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films built around a journey shared by the two leads",
+          "items": [
+            "Dil Hai Ke Manta Nahin",
+            "Jab We Met",
+            "Qarib Qarib Singlle",
+            "Jab Harry Met Sejal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-01",
+      "date": "2026-12-01",
+      "number": "048",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Rishi Kapoor",
+          "items": [
+            "Bobby",
+            "Karz",
+            "Chandni",
+            "102 Not Out"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs from the Medley in Mujhse Dosti Karoge",
+          "items": [
+            "Jhooth Bole Kauva Kaate",
+            "Le Jayenge Le Jayenge",
+            "Main Nikla Gaddi Leke",
+            "Aaj Kal Tere Mere Pyar Ke Charche"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies with 12 in the title",
+          "items": [
+            "Do Ankhen Barah Hath",
+            "12 O'Clock",
+            "12th Fail",
+            "Barah Aana"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Music Composers of the Soundtrack Album from Animal",
+          "items": [
+            "Pritam",
+            "Shreyas Puranik",
+            "Manan Bhardwaj",
+            "Vishal Mishra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-02",
+      "date": "2026-12-02",
+      "number": "049",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Dev.D",
+          "items": [
+            "Abhay Deol",
+            "Mahie Gill",
+            "Kalki Koechlin",
+            "Dibyendu Bhattacharya"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs sung by Shafqat Amanat Ali Khan",
+          "items": [
+            "Mitwa",
+            "Tu Hi Mera",
+            "Teri Jhuki Nazar",
+            "Tere Naina"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films ft. Vidya Balan",
+          "items": [
+            "Kahaani",
+            "Kismat Konnection",
+            "The Dirty Picture",
+            "Tumhari Sulu"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Film Titles with Card Playing terms",
+          "items": [
+            "Jackpot",
+            "King",
+            "Queen",
+            "Joker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-03",
+      "date": "2026-12-03",
+      "number": "050",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Good Newwz",
+          "items": [
+            "Akshay Kumar",
+            "Kareena Kapoor Khan",
+            "Diljit Dosanjh",
+            "Kiara Advani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs by Usha Uthup",
+          "items": [
+            "Ramba Ho Ho Ho",
+            "Darling",
+            "Hari Om Hari",
+            "Auva Auva Koi Yahan Nache"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films ft. Konkona Sen Sharma ",
+          "items": [
+            "Wake Up Sid",
+            "Life in a... Metro",
+            "Dolly Kitty Aur Woh Chamakte Sitare",
+            "Mr. and Mrs. Iyer"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Laal _________",
+          "items": [
+            "Peeli Ankhiyaan",
+            "Pari",
+            "Ishq",
+            "Dupatta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-04",
+      "date": "2026-12-04",
+      "number": "051",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Raanjhanaa",
+          "items": [
+            "Dhanush",
+            "Sonam Kapoor",
+            "Swara Bhasker",
+            "Mohammed Zeeshan Ayyub"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films ft. Saif Ali Khan and Deepika Padukone",
+          "items": [
+            "Love Aaj Kal",
+            "Cocktail",
+            "Race 2",
+            "Aarakshan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Superheroes from Indian Films",
+          "items": [
+            "Bhavesh Joshi",
+            "Minnal Murali",
+            "Krrish",
+            "G.One"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Directorial Debuts of Actors",
+          "items": [
+            "U Me Aur Hum",
+            "Madgaon Express",
+            "A Death in the Gunj",
+            "Taare Zameen Par"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-05",
+      "date": "2026-12-05",
+      "number": "052",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Shiddat",
+          "items": [
+            "Sunny Kaushal",
+            "Radhika Madan",
+            "Mohit Raina",
+            "Diana Penty"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Vikram Vedha",
+          "items": [
+            "Saif Ali Khan",
+            "Hrithik Roshan",
+            "Radhika Apte",
+            "Rohit Saraf"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Hindi Adaptations of English Films",
+          "items": [
+            "Dil Bechara",
+            "Bang Bang!",
+            "Laal Singh Chaddha",
+            "Players"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Chapters from Dhurandhar",
+          "items": [
+            "The Jinn",
+            "Et tu Brutus",
+            "Bullets and Roses",
+            "The Devil's Guardian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-06",
+      "date": "2026-12-06",
+      "number": "053",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Pati Patni Aur Woh ",
+          "items": [
+            "Kartik Aaryan",
+            "Bhumi Pednekar",
+            "Ananya Panday",
+            "Aparshakti Khurana"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movie Titles with Train Names",
+          "items": [
+            "Chennai Express",
+            "Kabul Express",
+            "Calcutta Mail",
+            "Heer Express"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Anil Kapoor-Sridevi Co Starrers",
+          "items": [
+            "Judaai",
+            "Lamhe",
+            "Mr. India",
+            "Laadla"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Cross-Border Romance Films",
+          "items": [
+            "Veer-Zaara",
+            "Gadar: Ek Prem Katha",
+            "Main Vaapas Aaunga",
+            "Refugee"
+          ]
+        }
+      ]
+    }
+  ]
+}
