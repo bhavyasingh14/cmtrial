@@ -1,7 +1,15 @@
 import {COLORS, MAX_MISTAKES, createState, dateKey, evaluateGuess, millisecondsToMidnight, normalisePuzzle, restoreState, selectPuzzle, shuffleCards, statistics, validateDataset} from './core.js';
-
+import {
+  assetUrl,
+  renderAfterGame,
+  track
+} from './site.js';
 const $ = id => document.getElementById(id);
 const PREFIX = 'filmi.connections.v1.';
+const pageDate =
+  location.pathname.match(
+    /^\/puzzles\/(\d{4}-\d{2}-\d{2})\/?$/
+  )?.[1] || null;
 const EMOJI = ['🎬', '📽️', '🎞️', '🎟️'];
 let dataset, puzzle, state, roundDate, preview = false, archive = false;
 let selected = new Set(), order = [], busy = false, lastDate = dateKey(), storageWorks = true;
@@ -27,10 +35,17 @@ function seededRandom(text) {
   return () => {seed += 0x6D2B79F5; let t = seed; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296;};
 }
 
-function loadRound(date = dateKey()) {
+function loadRound(date = pageDate || dateKey()) {
   const round = selectPuzzle(dataset, date);
   closeDialogs();
-  if (!round) {showUnavailable(); return;}
+  if (
+  !round ||
+  date > dateKey() ||
+  (pageDate && round.preview)
+) {
+  showUnavailable();
+  return;
+}
   puzzle = round.puzzle; preview = round.preview; roundDate = date; archive = date !== dateKey();
   const raw = parse(readStorage(storageKey()));
   state = restoreState(puzzle, date, preview, raw);
@@ -66,6 +81,7 @@ function render() {
     button.append(title);
     button.addEventListener('click', () => toggleCard(id));
     $('board').append(button);
+    renderAfterGame(puzzle, state);
   }
   if (activeId) [...$('board').children].find(b => b.dataset.cardId === activeId)?.focus({preventScroll: true});
   updateControls();
@@ -126,7 +142,27 @@ function submit() {
   const result = evaluateGuess(puzzle, state, [...selected]);
   if (result.type === 'duplicate') {say("You've tried that combination. Give it another cut.", 'attention'); return;}
   if (['invalid', 'finished'].includes(result.type)) return;
-  state = result.state; save();
+  if (state.guesses.length === 0) {
+  track('puzzle_start', {
+    puzzle_id: puzzle.id,
+    puzzle_date: roundDate,
+    mode: archive ? 'archive' : 'daily'
+  });
+}
+
+state = result.state;
+save();
+
+if (state.status !== 'playing') {
+  track('puzzle_complete', {
+    puzzle_id: puzzle.id,
+    puzzle_date: roundDate,
+    mode: archive ? 'archive' : 'daily',
+    outcome: state.status,
+    connections_found: state.solved.length,
+    mistakes: state.mistakes
+  });
+}
   if (result.type === 'correct') {
     selected.clear(); render();
     say(state.status === 'won' ? 'All four connections found. Take a bow.' : 'Cut! A perfect connection. Keep rolling.', 'success');
@@ -159,13 +195,37 @@ function showResults() {
 }
 
 function shareText() {
-  return ['Cine Mandali 🎬', `${preview ? 'Preview' : 'Show ' + (puzzle.number || puzzle.id)} · ${formatDate(roundDate, {day: 'numeric', month: 'short', year: 'numeric'})}`, '', ...state.history.map(row => row.map(n => EMOJI[n]).join('')), '', `${state.solved.length}/4 connections · ${state.mistakes}/4 retakes`, location.origin + location.pathname].join('\n');
+  return ['Cine Mandali 🎬', `${preview ? 'Preview' : 'Show ' + (puzzle.number || puzzle.id)} · ${formatDate(roundDate, {day: 'numeric', month: 'short', year: 'numeric'})}`, '', ...state.history.map(row => row.map(n => EMOJI[n]).join('')), '', `${state.solved.length}/4 connections · ${state.mistakes}/4 retakes`, new URL(
+  `/puzzles/${roundDate}/`,
+  location.origin
+).href].join('\n');
 }
 async function share() {
   const text = shareText();
   try {
     if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
     await navigator.clipboard.writeText(text);
+    if (state.guesses.length === 0) {
+  track('puzzle_start', {
+    puzzle_id: puzzle.id,
+    puzzle_date: roundDate,
+    mode: archive ? 'archive' : 'daily'
+  });
+}
+
+state = result.state;
+save();
+
+if (state.status !== 'playing') {
+  track('puzzle_complete', {
+    puzzle_id: puzzle.id,
+    puzzle_date: roundDate,
+    mode: archive ? 'archive' : 'daily',
+    outcome: state.status,
+    connections_found: state.solved.length,
+    mistakes: state.mistakes
+  });
+}
     $('shareStatus').textContent = 'Copied. Send a little cinema to someone.';
   } catch {
     $('shareText').value = text; $('shareFallback').hidden = false;
@@ -215,10 +275,10 @@ function updateCountdown() {
   const seconds = Math.ceil(ms / 1000);
   $('countdown').textContent = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60].map(n => String(n).padStart(2, '0')).join(':');
   const today = dateKey();
-  if (today !== lastDate) {lastDate = today; if (!archive) fetchDataset(true);}
+  if (today !== lastDate) {lastDate = today; if (!pageDate && !archive) fetchDataset(true);}
 }
 function showUnavailable() {
-  state = null; $('loading').hidden = true; $('board').replaceChildren(); $('solvedGroups').replaceChildren();
+  state = null; $('loading').hidden = true; $('board').replaceChildren(); $('solvedGroups').replaceChildren(); $('puzzleContact').hidden = true;
   const message = document.createElement('div'); message.className = 'load-error'; message.style.gridColumn = '1 / -1';
   message.textContent = 'The next show is being prepared. Come back soon for a new connection.'; $('board').append(message);
   $('board').setAttribute('aria-busy', 'false'); $('submitButton').disabled = true; $('shuffleButton').disabled = true; $('deselectButton').disabled = true;
@@ -230,7 +290,7 @@ function showUnavailable() {
 }
 async function fetchDataset(midnight = false) {
   try {
-    const response = await fetch('./puzzles.json', {cache: 'no-store'});
+    const response = await fetch('/puzzles.json', {cache: 'no-store'});
     if (!response.ok) throw new Error('Puzzle file unavailable');
     const next = validateDataset(await response.json()); dataset = next; loadRound();
     if (midnight) say(preview ? 'A new day, a little cinema. Try our preview edition.' : 'A new show is ready. Find today’s connections.');
@@ -251,7 +311,13 @@ $('deselectButton').addEventListener('click', () => {selected.clear(); render();
 $('submitButton').addEventListener('click', submit);
 $('resultsButton').addEventListener('click', showResults);
 $('shareButton').addEventListener('click', share);
-$('todayButton').addEventListener('click', () => loadRound());
+$('inlineShareButton')?.addEventListener('click', () => {
+  showResults();
+  share();
+});
+$('todayButton').addEventListener('click', () => {
+  location.href = '/';
+});
 document.querySelectorAll('[data-open]').forEach(button => button.addEventListener('click', () => openDialog(button.dataset.open)));
 document.querySelectorAll('.close-dialog').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
 document.querySelectorAll('dialog').forEach((dialog, index) => {
@@ -263,6 +329,11 @@ document.querySelectorAll('dialog').forEach((dialog, index) => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Enter' && selected.size === 4 && !document.querySelector('dialog[open]') && (event.target === document.body || event.target.closest('.film-card'))) {event.preventDefault(); submit();}
 });
-document.addEventListener('visibilitychange', () => {if (!document.hidden) {updateCountdown(); if (dataset && !archive && roundDate !== dateKey()) fetchDataset(true);}});
+document.addEventListener('visibilitychange', () => {if (!document.hidden) {updateCountdown(); if (
+  dataset &&
+  !pageDate &&
+  !archive &&
+  roundDate !== dateKey()
+) fetchDataset(true);}});
 window.addEventListener('storage', event => {if (state && event.key === storageKey()) loadRound(roundDate);});
 fetchDataset(); updateCountdown(); setInterval(updateCountdown, 1000);
