@@ -214,7 +214,7 @@ def page(path, title, description, body):
 
   {analytics}
 </head>
-<body>
+<body class="info-body">
   <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="masthead">
