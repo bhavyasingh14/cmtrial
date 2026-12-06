@@ -153,6 +153,9 @@ nav = '''
 
 footer = '''
 <footer class="page-footer">
+<span class="footer-credit">
+  Curated by Bhavya and Kostuv
+</span>
   <nav class="site-links" aria-label="Footer">
     <a href="/about/">About &amp; contact</a>
     <a href="/privacy/">Privacy</a>
@@ -210,7 +213,7 @@ def page(path, title, description, body):
 
   <link rel="stylesheet" href="/fonts.css">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/site.css?v=pages-1">
+  <link rel="stylesheet" href="/site.css?v=pages-2">
 
   {analytics}
 </head>
@@ -297,8 +300,9 @@ page(
     '/about/',
     'About CineMandali',
     'Meet the daily Bollywood connections game and send your suggestions.',
-    '<p>CineMandali is an independent daily Bollywood connections '
-    'game, created and curated by Bhavya.</p>'
+    '<p>CineMandali is an independent daily Bollywood connections game.</p>'
+    '<p class="curator-credit">Curated by '
+    '<strong>Bhavya and Kostuv</strong>.</p>'
     '<p>Find four groups of four cards. A fresh puzzle arrives '
     'at midnight, India time.</p>'
     '<h2>Have a connection in mind?</h2>'
