@@ -81,7 +81,9 @@ function render() {
     button.append(title);
     button.addEventListener('click', () => toggleCard(id));
     $('board').append(button);
-    renderAfterGame(puzzle, state);
+      $('shareFallback').hidden = true;
+  renderAfterGame(puzzle, state);
+}
   }
   if (activeId) [...$('board').children].find(b => b.dataset.cardId === activeId)?.focus({preventScroll: true});
   updateControls();
@@ -202,38 +204,32 @@ function shareText() {
 }
 async function share() {
   const text = shareText();
+
   try {
-    if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+    if (!navigator.clipboard?.writeText) {
+      throw new Error('Clipboard unavailable');
+    }
+
     await navigator.clipboard.writeText(text);
-    if (state.guesses.length === 0) {
-  track('puzzle_start', {
-    puzzle_id: puzzle.id,
-    puzzle_date: roundDate,
-    mode: archive ? 'archive' : 'daily'
-  });
-}
 
-state = result.state;
-save();
+    track('result_copy', {
+      puzzle_id: puzzle.id,
+      puzzle_date: roundDate
+    });
 
-if (state.status !== 'playing') {
-  track('puzzle_complete', {
-    puzzle_id: puzzle.id,
-    puzzle_date: roundDate,
-    mode: archive ? 'archive' : 'daily',
-    outcome: state.status,
-    connections_found: state.solved.length,
-    mistakes: state.mistakes
-  });
-}
-    $('shareStatus').textContent = 'Copied. Send a little cinema to someone.';
+    $('shareStatus').textContent =
+      'Copied. Send a little cinema to someone.';
   } catch {
-    $('shareText').value = text; $('shareFallback').hidden = false;
-    $('shareText').focus(); $('shareText').select();
-    $('shareStatus').textContent = 'Select and copy your result below.';
+    $('shareText').value = text;
+    $('shareFallback').hidden = false;
+
+    $('shareText').focus();
+    $('shareText').select();
+
+    $('shareStatus').textContent =
+      'Select and copy your result below.';
   }
 }
-
 function records() {
   const values = new Map(memory);
   try {for (let i = 0; i < localStorage.length; i++) {const key = localStorage.key(i); if (key?.startsWith(PREFIX)) values.set(key, localStorage.getItem(key));}} catch {storageWorks = false;}
