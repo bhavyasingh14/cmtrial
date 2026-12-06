@@ -3,10 +3,18 @@ import {
   restoreState
 } from './core.js';
 
-import {
-  datedPuzzles
-} from './content.js';
+function datedPuzzles(data) {
+  let index = 0;
 
+  return data.puzzles.map(puzzle => {
+    const date = puzzle.date || new Date(
+      Date.parse(data.startDate + 'T00:00:00Z') +
+      index++ * 86400000
+    ).toISOString().slice(0, 10);
+
+    return {...puzzle, date};
+  });
+}
 /* Resolve images from the website root, including on dated pages. */
 export function assetUrl(path) {
   return new URL(path, location.origin + '/').href;
