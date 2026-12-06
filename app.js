@@ -67,42 +67,72 @@ function loadRound(date = pageDate || dateKey()) {
 
 function render() {
   const activeId = document.activeElement?.dataset.cardId;
+
   renderSolved();
   $('board').replaceChildren();
+
   for (const id of order) {
     const card = puzzle.cards.find(c => c.id === id);
-    if (!card || state.solved.includes(card.groupId) || state.status === 'lost') continue;
+
+    if (
+      !card ||
+      state.solved.includes(card.groupId) ||
+      state.status === 'lost'
+    ) {
+      continue;
+    }
+
     const button = document.createElement('button');
     button.className = 'film-card';
-    button.type = 'button'; button.dataset.cardId = id;
-    button.setAttribute('aria-pressed', String(selected.has(id)));
+    button.type = 'button';
+    button.dataset.cardId = id;
+
+    button.setAttribute(
+      'aria-pressed',
+      String(selected.has(id))
+    );
+
     button.setAttribute('aria-label', card.title);
-    const title = document.createElement('span'); title.className = 'card-title'; title.textContent = card.title;
+
+    const title = document.createElement('span');
+    title.className = 'card-title';
+    title.textContent = card.title;
+
     button.append(title);
-    button.addEventListener('click', () => toggleCard(id));
+
+    button.addEventListener('click', () => {
+      toggleCard(id);
+    });
+
     $('board').append(button);
-      $('shareFallback').hidden = true;
-  renderAfterGame(puzzle, state);
-}
   }
-  if (activeId) [...$('board').children].find(b => b.dataset.cardId === activeId)?.focus({preventScroll: true});
+
+  if (activeId) {
+    [...$('board').children]
+      .find(button => button.dataset.cardId === activeId)
+      ?.focus({preventScroll: true});
+  }
+
   updateControls();
+
   const finished = state.status !== 'playing';
   $('resultSummary').hidden = !finished;
-  // Show the box only when the puzzle has ended.
-$('puzzleContact').hidden = !finished;
 
-// Display the message you wrote for this puzzle.
-const dailyMessage =
-  typeof puzzle.dailyMessage === 'string'
-    ? puzzle.dailyMessage.trim()
-    : '';
+  const retakes = MAX_MISTAKES - state.mistakes;
 
-$('dailyPuzzleMessage').textContent = dailyMessage;
-$('dailyPuzzleMessage').hidden = !dailyMessage;
-  $('resultHeading').textContent = state.status === 'won' ? "That's a wrap!" : 'Every show has a twist.';
-  $('resultText').textContent = state.status === 'won' ? `${4 - state.mistakes} ${4 - state.mistakes === 1 ? 'retake' : 'retakes'} to spare. All connections found.` : `${state.solved.length} of 4 connections found. Come back for the next show.`;
+  $('resultHeading').textContent =
+    state.status === 'won'
+      ? "That's a wrap!"
+      : 'Every show has a twist.';
+
+  $('resultText').textContent =
+    state.status === 'won'
+      ? `${retakes} ${retakes === 1 ? 'retake' : 'retakes'} to spare. All connections found.`
+      : `${state.solved.length} of 4 connections found. Come back for the next show.`;
+
   $('shareFallback').hidden = true;
+
+  renderAfterGame(puzzle, state);
 }
 
 function renderSolved() {
